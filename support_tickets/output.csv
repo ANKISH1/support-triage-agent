@@ -1,0 +1,141 @@
+status,product_area,response,justification,request_type
+replied,conversation_management,"This article explains how to connect Claude to Microsoft 365 using our pre-built MCP connector, allowing Claude to search, analyze, and access information across SharePoint, OneDrive, Outlook, and Teams.
+> The Microsoft 365 connector is available on all Claude plans: Free, Pro, Max, Team, and Enterprise.
+With Microsoft 365 connected, Claude can:
+- **Search and analyze documents** across SharePoint",Detected as product_issue. Matched with conversation_management documentation based on keywords and topic alignment.,product_issue
+replied,screen,"After integrating iCIMS Prime Assessment - HackerRank platforms, you can use this integration to send prime assessments to the candidates.
+This article describes how you can send HackerRank Test invites from iCIMS Prime Assessment and view the candidate's reports.
+After you have configured the integration with HackerRank for Work, you can send the prime assessments to the candidates in two ways:
+-",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,travel_support,"The magic of travel begins with a single tap.
+With Visa, travelling the world is beautifully simple.
+Wherever you wander, let every journey feel simple, secure, and full of possibility.
+- [Why travel with Visa](#1)
+- [Tools](#2)
+- [Offers and perks](#3)
+- [Tips](#4)
+- [If you’re going to China](#5)
+- [Travel help](#6)
+- [Explore Destinations](#7)
+One card. 200+ countries. 80m+ merchants worldwide.",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
+replied,screen,"The Technical Screen mock interview uses an AI-powered, voice-based interviewer to conduct fully autonomous interviews for technical and non-technical roles.
+The interview mirrors real-world interview structure and rigor. It provides structured, unbiased feedback to help you evaluate your performance.
+You can take a Technical Screen mock interview for the following roles:
+- Software Engineer
+- Fro",Detected as bug. Matched with screen documentation based on keywords and topic alignment.,bug
+replied,screen,"**How does scoring work? **
+Refer to the [Scoring](https://www.hackerrank.com/scoring) Documentation.
+**What should I do if my challenges do not load or show an infinite Processing message?**
+1.  Close the challenge window, then reopen it using the same challenge link.
+2.  Open the challenge in another supported browser, such as the latest versions of Chrome, Firefox, or Edge, for full compatibili",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,screen,"HackerRank QuickApply is a free browser extension that simplifies the job application process by automatically filling application forms using information from your HackerRank profile.
+QuickApply extracts key details from your HackerRank profile, such as personal information, work experience, education, and skills, to populate job application forms automatically. It currently supports applications",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,screen,"This guide describes the configuration steps to deploy Interviews for Workday Integration.
+1.  You must have the Workday Recruiting Module enabled and in scope.
+2.  ‘Interview (Default Definition)’ business process must exist in the tenant.
+1.  Search for ‘bp: Interview’ to check if this exists in the tenant already.
+2.  If not, set up and configure the ‘Interview (Default Definition)’ Business Pr",Detected as bug. Matched with screen documentation based on keywords and topic alignment.,bug
+replied,screen,"This document explains how HackerRank designs, builds, and delivers datasets across the SDLC to help customers accelerate software development.
+The workflow diagram below illustrates the HackerRank Dataset Creation Methodology.
+![Screenshot 2025-06-18 at 2.44.49 PM.png](https://assets.usepylon.com/e6a58e21-be80-4777-9eaf-f73beeee94d9%2F1750240565284-Screenshot2025-06-18at2.44.49PM.png?Expires=2533",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,screen,"<img src=""https://assets.usepylon.com/e6a58e21-be80-4777-9eaf-f73beeee94d9%2F1734046394150-?Expires=253370764800&amp;Signature=jdarGHfEmPbVw30KAZ2LbABPAHcSmjV1aJwDNHnpO6hUPdVKTdfnfvdTbX8RHPL8ZhAv8k8r6swdch0LT4Fhe1igJEYc3nh8GWgXPDL3aUgfoaeJs2r0ep4GoPj6SvDcHm9Yc4YCVMGyGVhm5VZxOL91fWEpUICiBT7IZoQDdZ9mjE7AzO-8LuztC9hwoLX~E95IGKA~xpDTC7smLy6J5s4Tak48RemnRzWsZuhiNHloTNQAnQWO8OsZYuM0p0oJWP4CNYjGYuf6ZjbGA",Detected as bug. Matched with screen documentation based on keywords and topic alignment.,bug
+replied,screen,HackerRank is a leading technology hiring platform that enables you to hire skilled developers by conducting online assessments. Many companies use the HackerRank platform to conduct their campus hiring programs to select the right talent among them to suit your company's business requirements. The platform allows candidates to attend the hiring company's assessments and display their coding and t,Detected as invalid. Matched with screen documentation based on keywords and topic alignment.,invalid
+replied,screen,"HackerRank integrates with Oracle Recruiting Cloud for Tests and Interviews to facilitate an easy and seamless hiring experience. This document walks through different use cases supported by the HackerRank—Oracle Recruiting Cloud (ORC) Integration and covers FAQs.
+- Send Test invites to candidates from ORC via your Candidate Selection Process.
+- View candidate’s Test results in ORC, including scor",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,general_support,"> Skills are available for users on free, Pro, Max, Team, and Enterprise plans. This feature requires **[code execution to be enabled](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude#h_1c99382190)**. Skills are also available in beta for Claude Code users and for all API users using the code execution tool.
+Custom Skills let you enhance Claude with specialized kno",Detected as bug. Matched with general_support documentation based on keywords and topic alignment.,bug
+replied,screen,"HackerRank integrates with the Microsoft Outlook calendar to facilitate a seamless remote interviewing experience.
+As part of this workflow, users can install the HackerRank calendar add-on and schedule remote technical interviews directly from the Microsoft Outlook calendar app. This results in a hassle-free interview scheduling experience that saves a lot of time and effort.
+**Prerequisites**
+Yo",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,screen,"This document is meant for partners who wish to develop an integration with HackerRank for Work. We are constantly working with ATS vendors to develop integrations for a better user experience. This document will give you all the information you need to develop an integration yourself.
+A number of our enterprise customers - i.e those who use HackerRank for Work Tests and Interviews for the evaluat",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+escalated,conversation_management,This issue requires further investigation and has been escalated to the support team,Detected as bug. Matched with conversation_management documentation based on keywords and topic alignment.,bug
+replied,travel_support,"Need help? Give us a call For lost or stolen credit cards, please call us:
+| Country | Phone |
+|----|----|
+| Anguilla | 1 800 847 2911 |
+| Antigua | 1 800 847 2911 |
+| Argentina | 0800 666 0171 |
+| Aruba | 800 1518 |
+| Australia | 1 800 125 440 |
+| Austria | 0 800 200 288; await second dial tone, then dial: 800 892 8134 |
+| Bahamas | 1 800 847 2911 |
+| Bahrain | 800 006 |
+| Barbados | 1 800 847 29",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
+replied,screen,"The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out to potential employers.
+You can create a resume in one of the following ways:
+- Build from scratch using a template.
+- Import an existing resume in .doc, .docx, or .pdf format.
+To create a resume from ",Detected as bug. Matched with screen documentation based on keywords and topic alignment.,bug
+replied,screen,"<img src=""https://assets.usepylon.com/e6a58e21-be80-4777-9eaf-f73beeee94d9%2F1734046394150-?Expires=253370764800&amp;Signature=jdarGHfEmPbVw30KAZ2LbABPAHcSmjV1aJwDNHnpO6hUPdVKTdfnfvdTbX8RHPL8ZhAv8k8r6swdch0LT4Fhe1igJEYc3nh8GWgXPDL3aUgfoaeJs2r0ep4GoPj6SvDcHm9Yc4YCVMGyGVhm5VZxOL91fWEpUICiBT7IZoQDdZ9mjE7AzO-8LuztC9hwoLX~E95IGKA~xpDTC7smLy6J5s4Tak48RemnRzWsZuhiNHloTNQAnQWO8OsZYuM0p0oJWP4CNYjGYuf6ZjbGA",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,travel_support,"Need help? Give us a call For lost or stolen credit cards, please call us:
+| Country | Phone |
+|----|----|
+| Anguilla | 1 800 847 2911 |
+| Antigua | 1 800 847 2911 |
+| Argentina | 0800 666 0171 |
+| Aruba | 800 1518 |
+| Australia | 1 800 125 440 |
+| Austria | 0 800 200 288; await second dial tone, then dial: 800 892 8134 |
+| Bahamas | 1 800 847 2911 |
+| Bahrain | 800 006 |
+| Barbados | 1 800 847 29",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
+replied,privacy,"> Claude for PowerPoint is currently a beta in research preview and available to Pro, Max, Team, and Enterprise plans.
+Claude for PowerPoint is an add-in that integrates Claude into your PowerPoint workflow. It's designed for professionals who build presentations, particularly those who spend significant time creating and refining slide decks.
+With Claude for PowerPoint, you can:
+- Build new slide",Detected as product_issue. Matched with privacy documentation based on keywords and topic alignment.,product_issue
+replied,privacy,"> Claude in Chrome is available in beta for all paid plans (Pro, Max, Team, and Enterprise) on the Chrome web browser.
+This article explains the risks of using Claude in Chrome and provides best practices for protecting yourself and your data.
+Claude in Chrome allows Claude to interact directly with websites on your behalf, which carries inherent risks. Understanding these risks helps you use the ",Detected as product_issue. Matched with privacy documentation based on keywords and topic alignment.,product_issue
+replied,travel_support,"- [Security compliance](/support/small-business/security-compliance.html)
+- [Data security](/support/small-business/data-security.html)
+- [Fraud prevention](/support/small-business/fraud-protection.html)
+Protect your business from fraud
+Keep your transactions safe.
+[Visa card security features](/dam/VCOM/download/merchants/New_VBM_Acq_Merchant_62714_v5.pdf) [Visa card acceptance guidelines](/dam/V",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
+replied,privacy,"This guide helps you use Claude for Education through your university-sponsored account. Find resources and answers to frequently asked questions about getting started, optimizing usage, and troubleshooting issues.
+---
+Your university-sponsored Claude for Education account includes:
+- **Enhanced context window:** Upload hundreds of pages of text (up to 500k tokens when using specific models) for a",Detected as feature_request. Matched with privacy documentation based on keywords and topic alignment.,feature_request
+replied,general_support,"> Claude for PowerPoint is currently a beta in research preview and available to Pro, Max, Team, and Enterprise plans.
+Claude for PowerPoint is an add-in that integrates Claude into your PowerPoint workflow. It's designed for professionals who build presentations, particularly those who spend significant time creating and refining slide decks.
+With Claude for PowerPoint, you can:
+- Build new slide",Detected as invalid. Matched with general_support documentation based on keywords and topic alignment.,invalid
+replied,travel_support,"The magic of travel begins with a single tap.
+With Visa, travelling the world is beautifully simple.
+Wherever you wander, let every journey feel simple, secure, and full of possibility.
+- [Why travel with Visa](#1)
+- [Tools](#2)
+- [Offers and perks](#3)
+- [Tips](#4)
+- [If you’re going to China](#5)
+- [Travel help](#6)
+- [Explore Destinations](#7)
+One card. 200+ countries. 80m+ merchants worldwide.",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
+replied,conversation_management,"Code Review analyzes your GitHub pull requests and posts findings as inline comments on the lines of code where it found issues. A fleet of specialized agents examine the code changes in the context of your full codebase, looking for logic errors, security vulnerabilities, broken edge cases, and regressions.
+This article covers how to enable Code Review, configure review triggers, customize what g",Detected as product_issue. Matched with conversation_management documentation based on keywords and topic alignment.,product_issue
+replied,screen,"This guide provides best practices to maintain test integrity.
+Before inviting candidates, ensure the test does not contain any leaked questions. If leaked questions are identified:
+- Remove or replace them before candidates take the test.
+- If leaked questions are discovered after the test, exclude them from scoring and check for plagiarism or copied content in the candidates' submissions.
+- Use ",Detected as product_issue. Matched with screen documentation based on keywords and topic alignment.,product_issue
+replied,conversation_management,"This article provides information on how to enable the Claude LTI integration in Canvas LMS. These steps are intended for Claude for Education administrators and Learning Management Systems (LMS) administrators.
+1. In Canvas, sign in as an administrator and navigate to **Admin -> Developer Keys**.
+2. Click ""+ Developer Key"" then ""+ LTI Key.""
+3. Enter the following:
+1. **Key Name:** Claude LTI
+2. *",Detected as product_issue. Matched with conversation_management documentation based on keywords and topic alignment.,product_issue
+replied,travel_support,"Need help? Give us a call For lost or stolen credit cards, please call us:
+| Country | Phone |
+|----|----|
+| Anguilla | 1 800 847 2911 |
+| Antigua | 1 800 847 2911 |
+| Argentina | 0800 666 0171 |
+| Aruba | 800 1518 |
+| Australia | 1 800 125 440 |
+| Austria | 0 800 200 288; await second dial tone, then dial: 800 892 8134 |
+| Bahamas | 1 800 847 2911 |
+| Bahrain | 800 006 |
+| Barbados | 1 800 847 29",Detected as product_issue. Matched with travel_support documentation based on keywords and topic alignment.,product_issue
